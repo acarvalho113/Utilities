@@ -12,7 +12,7 @@ Antes de integrar um repositório no seu código, verifique o tipo de licença:
 *   🟡 **MPL 2.0 (Mozilla):** Meio-termo. Pode ser usada comercialmente em código fechado, mas se modificar diretamente o *código-fonte original da ferramenta*, essas modificações específicas têm de ser partilhadas.
 *   🟠 **GPL v3:** *Copyleft*. Se criar uma aplicação que inclua ou derive deste código e a **distribuir** (ex: software desktop, executáveis locais), o seu software também terá de ser GPL (código aberto). Num modelo SaaS (onde o código corre apenas no seu servidor), as regras são ligeiramente mais brandas, mas requerem atenção.
 *   🔴 **AGPL v3:** *Copyleft* forte para a Web. Excelente para uso pessoal ou interno (como no seu laboratório doméstico), mas **muito perigosa para Micro-SaaS ou APIs comerciais fechadas**. Se oferecer o software como um serviço web, é obrigado a abrir o código-fonte de toda a sua aplicação ao público.
-*   🟣 **Fair-code / BSL (Business Source License):** Licenças não aprovadas pela OSI (*Open Source Initiative*). Permitem o uso livre e gratuito, mas proíbem estritamente que pegue no software e o revenda diretamente como um serviço gerido (SaaS concorrente).
+*   🟣 **Fair-code / BSL / FSL:** Licenças *source-available* com restrições de uso definidas por cada projeto, como limites a serviços concorrentes. Leia os termos aplicáveis; não presuma as mesmas permissões de MIT ou Apache.
 
 ---
 
@@ -285,6 +285,22 @@ Ferramentas para rodar, construir e integrar modelos de inteligência artificial
     *   **O que é:** Mecanismo de busca com IA que pesquisa a web e apresenta respostas com citações.
     *   **Quando usar:** Para estudar ou hospedar uma experiência de busca na web com síntese por IA.
     *   **Licença:** 🔴 **AGPL v3**
+*   **[Orkas-AI/Orkas](https://github.com/Orkas-AI/Orkas)**
+    *   **O que é:** Aplicativo desktop local-first que coordena uma equipe de agentes de IA, incluindo agentes especialistas e ferramentas de programação externas.
+    *   **Quando usar:** Para dividir objetivos em tarefas e acompanhar projetos e automações conduzidos por agentes.
+    *   **Licença:** 🟢 **MIT**
+*   **[outsourc-e/hermes-workspace](https://github.com/outsourc-e/hermes-workspace)**
+    *   **O que é:** Workspace web para o Hermes Agent, com chat, arquivos, memória, skills, terminal e controle de fluxos com múltiplos agentes.
+    *   **Quando usar:** Para reunir as ferramentas de uso e operação do Hermes em uma interface de workspace.
+    *   **Licença:** 🟢 **MIT**
+*   **[colbymchenry/codegraph](https://github.com/colbymchenry/codegraph)**
+    *   **O que é:** Grafo local de conhecimento do código, sincronizado com alterações para fornecer contexto a agentes de programação.
+    *   **Quando usar:** Para ajudar agentes a navegar por relações entre símbolos e arquivos, reduzindo buscas e contexto repetido.
+    *   **Licença:** 🟢 **MIT**
+*   **[junhoyeo/tokscale](https://github.com/junhoyeo/tokscale)**
+    *   **O que é:** CLI e painel para acompanhar uso de tokens e custos em vários agentes de programação.
+    *   **Quando usar:** Para analisar o consumo local por ferramenta e sessão; o envio de dados para o leaderboard é opcional.
+    *   **Licenças:** CLI e núcleo sob **MIT**; aplicação web sob **AGPL v3**; conteúdo curado em `packages/frontend/src/content` sob **CC BY 4.0**.
 
 ---
 
@@ -298,17 +314,25 @@ Repositórios com skills e extensões de instruções para agentes (Cursor, Clau
 *   **[mattpocock/skills (grill-me / improve-codebase / tdd / handoff / triage / prototype)](https://github.com/mattpocock/skills)**
     *   **O que é:** Coleção gigante de regras rígidas de arquitetura, testes e *debugging*.
     *   **Licença:** 🟢 **MIT**
+*   **[JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman)**
+    *   **O que é:** Skills e utilitários que reduzem o texto das respostas e a saída de ferramentas de agentes de programação, preservando o conteúdo técnico.
+    *   **Quando usar:** Para diminuir a verbosidade e o volume de tokens no uso do Codex e de outros agentes.
+    *   **Licença:** 🟢 **Apache 2.0**
 *   **[vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser)**
     *   **O que é:** Equipa o agente com um navegador real.
     *   **Licença:** 🟢 **Apache 2.0**.
-*   **[anthropics/skills (frontend-design)](https://github.com/anthropics/skills)**
-    *   **O que é:** Biblioteca focada em UI/UX, espaçamento e tipografia de alto nível.
-    *   **Licença:** Não identificada na raiz do repositório; confirme a licença aplicável a esta skill.
+*   **[anthropics/skills (frontend-design / canvas-design)](https://github.com/anthropics/skills)**
+    *   **O que é:** Skills para orientar a criação de interfaces e de arte visual em arquivos PNG ou PDF.
+    *   **Licença:** 🟢 **Apache 2.0** nas licenças das skills consultadas.
 *   **[cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill)**
     *   **O que é:** Auditoria de segurança *step-by-step* liderada pela Cloudflare.
     *   **Licença:** 🟢 **MIT**.
 *   **[Nutlope/hallmark](https://github.com/Nutlope/hallmark)**
     *   **O que é:** Skill para remover traços estéticos que denunciam que um site foi feito por IA.
+    *   **Licença:** 🟢 **MIT**
+*   **[uizze/uizze (anti-ui-slop)](https://github.com/uizze/uizze)**
+    *   **O que é:** Skills de design para agentes, incluindo uma que ajuda a evitar interfaces genéricas e padrões visuais comuns em telas geradas por IA.
+    *   **Quando usar:** Para orientar a criação e revisão de interfaces com base no produto e no sistema visual existente.
     *   **Licença:** 🟢 **MIT**
 *   **[nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)**
     *   **O que é:** Fornece inteligência de design para gerar landing pages comerciais completas com as cores/tipografia corretas.
@@ -321,6 +345,10 @@ Repositórios com skills e extensões de instruções para agentes (Cursor, Clau
     *   **O que é:** Conjunto de skills com boas práticas modernas da plataforma web e dados de compatibilidade de navegadores para agentes de programação.
     *   **Quando usar:** Para orientar agentes na criação ou modernização de aplicações web, com foco em APIs atuais, desempenho e acessibilidade.
     *   **Licença:** 🟢 **Apache 2.0**
+*   **[vercel-labs/agent-skills (web-design-guidelines)](https://github.com/vercel-labs/agent-skills)**
+    *   **O que é:** Coleção oficial de skills da Vercel, incluindo uma para revisar código de interface segundo práticas de acessibilidade, desempenho e UX.
+    *   **Quando usar:** Para inspecionar interfaces web e receber apontamentos ligados a regras atuais de implementação.
+    *   **Licença:** 🟢 **MIT**
 *   **[mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill)**
     *   **O que é:** Skill de pesquisa que reúne informações recentes de fontes como Reddit, X, YouTube, Hacker News e web para sintetizar um resumo fundamentado.
     *   **Quando usar:** Para pesquisar um tema em várias fontes e obter uma síntese com contexto.
@@ -344,6 +372,10 @@ Repositórios com skills e extensões de instruções para agentes (Cursor, Clau
 *   **[expo/skills](https://github.com/expo/skills)**
     *   **O que é:** Skills oficiais da Expo para orientar agentes de IA em desenvolvimento, publicação, atualização e depuração de aplicativos Expo.
     *   **Quando usar:** Para ajudar agentes a aplicar APIs, ferramentas e práticas recomendadas do ecossistema Expo.
+    *   **Licença:** 🟢 **MIT**
+*   **[coreyhaines31/marketingskills (seo-audit / ai-seo)](https://github.com/coreyhaines31/marketingskills)**
+    *   **O que é:** Coleção de skills de marketing para agentes de IA, incluindo auditoria de SEO tradicional e otimização para respostas de buscadores de IA.
+    *   **Quando usar:** Para revisar SEO técnico e on-page ou melhorar a descoberta e citação de conteúdo em respostas de IA.
     *   **Licença:** 🟢 **MIT**
 *   **[latent-spaces/brag](https://github.com/latent-spaces/brag)**
     *   **O que é:** Skill que transforma um projeto em um vídeo curto de lançamento; inclui a variante mais enxuta `/brag-slim`.
@@ -423,6 +455,10 @@ Repositórios com skills e extensões de instruções para agentes (Cursor, Clau
     *   **O que é:** Projeto open-source que habilita recursos dos AirPods no Android e Linux.
     *   **Quando usar:** Para acessar controles de ruído, detecção de uso e bateria em dispositivos compatíveis.
     *   **Licença:** 🟠 **GPL v3**
+*   **[mobile-next/mobilecli](https://github.com/mobile-next/mobilecli)**
+    *   **O que é:** CLI para controlar dispositivos iOS e Android, simuladores e emuladores; inclui uma skill para agentes de programação.
+    *   **Quando usar:** Para automatizar operações e testes de aplicativos em dispositivos móveis a partir do terminal ou de um agente.
+    *   **Licença:** 🟣 **FSL 1.1**; após dois anos da disponibilização, o software também pode ser usado sob **Apache 2.0**.
 *   **[ShareX/ShareX](https://github.com/ShareX/ShareX)**
     *   **O que é:** Aplicação Windows para capturar e gravar a tela e automatizar o envio de arquivos.
     *   **Quando usar:** Para criar capturas, anotações e fluxos de compartilhamento com atalhos.
@@ -983,6 +1019,11 @@ A esmagadora maioria destes projetos utiliza a GPL/AGPL para garantir que contri
     *   **O que é:** Guias concisos de boas práticas para segurança de aplicações.
     *   **Quando usar:** Para consultar recomendações durante o desenvolvimento e revisão de sistemas.
     *   **Licença:** CC-BY-SA 4.0
+*   **[semgrep/semgrep](https://github.com/semgrep/semgrep)**
+*   **[google/osv-scanner](https://github.com/google/osv-scanner)**
+*   **[zizmorcore/zizmor](https://github.com/zizmorcore/zizmor)**
+*   **[bridgecrewio/checkov](https://github.com/bridgecrewio/checkov)**
+*   **[anchore/grype](https://github.com/anchore/grype)**
 *   **[danielmiessler/SecLists](https://github.com/danielmiessler/SecLists)**
     *   **O que é:** Coleção de listas de nomes, URLs, senhas e payloads usada em testes de segurança.
     *   **Quando usar:** Em avaliações autorizadas de aplicações e infraestrutura.
