@@ -670,6 +670,10 @@ Atenção especial nesta categoria, pois muitas destas empresas sobrevivem vende
     *   **O que é:** Plataforma de medição de uso e faturação por consumo, com gestão de subscrições, pagamentos e análise de receita.
     *   **Quando usar:** Para implementar cobrança baseada no uso ou gerir subscrições e faturação num produto SaaS.
     *   **Licença:** 🔴 **AGPL v3** (A oferta como serviço de uma versão modificada pode exigir a disponibilização do código-fonte correspondente).
+*   **[corvo-technology/corvo-nfse](https://github.com/corvo-technology/corvo-nfse)**
+    *   **O que é:** API REST e servidor MCP, self-hosted ou cloud, para emitir NFS-e brasileira; NF-e e NFC-e estão disponíveis em homologação.
+    *   **Quando usar:** Para integrar emissão e gestão de notas fiscais a um SaaS, ERP ou backend, usando SDKs e webhooks.
+    *   **Licença:** 🔴 **AGPL v3**
 *   **[postalserver/postal](https://github.com/postalserver/postal)**
     *   **O que é:** Plataforma de entrega de e-mails para envio e receção, que pode ser alojada na própria infraestrutura.
     *   **Quando usar:** Para operar um serviço próprio de entrega de e-mails transacionais ou de entrada.
