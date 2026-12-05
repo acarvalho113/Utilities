@@ -384,6 +384,10 @@ Repositórios com skills e extensões de instruções para agentes (Cursor, Clau
     *   **O que é:** Skills oficiais da Expo para orientar agentes de IA em desenvolvimento, publicação, atualização e depuração de aplicativos Expo.
     *   **Quando usar:** Para ajudar agentes a aplicar APIs, ferramentas e práticas recomendadas do ecossistema Expo.
     *   **Licença:** 🟢 **MIT**
+*   **[scenario-labs/skills](https://github.com/scenario-labs/skills)**
+    *   **O que é:** Skills para agentes que orientam a geração de imagens, vídeo, áudio e modelos 3D pelo Scenario MCP, além de fluxos para ferramentas 3D e engines de jogos.
+    *   **Quando usar:** Para conectar agentes ao Scenario MCP ou orientar tarefas de criação em Blender, Maya, ZBrush, Unreal e Unity.
+    *   **Licença:** 🟢 **MIT**
 *   **[latent-spaces/brag](https://github.com/latent-spaces/brag)**
     *   **O que é:** Skill que transforma um projeto em um vídeo curto de lançamento; inclui a variante mais enxuta `/brag-slim`.
     *   **Quando usar:** Para criar vídeos de apresentação de projetos com animação, música e texto para divulgação.
@@ -1018,6 +1022,77 @@ Atenção especial nesta categoria, pois muitas destas empresas sobrevivem vende
 
 ---
 
+## 🎮 Jogos, 3D e Computação Gráfica
+
+Ferramentas para criar ativos 3D, integrar agentes a ferramentas de modelagem e engines de jogos, e desenvolver sistemas gráficos.
+
+*   **[ahujasid/mcp-for-blender](https://github.com/ahujasid/mcp-for-blender)**
+    *   **O que é:** Complemento e servidor MCP comunitário que permite a modelos de linguagem controlar o Blender para criar e manipular cenas 3D.
+    *   **Quando usar:** Para modelar ou editar cenas do Blender com um agente conectado por MCP.
+    *   **Licença:** 🟠 **GPL 3.0**.
+*   **[shefq/blendrelay-mcp](https://github.com/shefq/blendrelay-mcp)**
+    *   **O que é:** Add-on para Blender 4.5+ e servidor MCP para criar e editar cenas, trabalhar com referências e direcionar alterações a partir do viewport.
+    *   **Quando usar:** Para transformar instruções e referências visuais em alterações na cena aberta do Blender por meio de um agente compatível.
+    *   **Licença:** 🟢 **MIT**.
+*   **[OpenDCAI/GameFactory-3A](https://github.com/OpenDCAI/GameFactory-3A)**
+    *   **O que é:** Framework e conjunto de skills para geração de jogos e ativos, com suporte a fluxos que envolvem Unreal Engine, Blender, Unity, Godot e Three.js.
+    *   **Quando usar:** Para explorar a criação de jogos assistida por IA e integrar ativos de imagem, 3D, movimento e áudio.
+    *   **Licença:** 🟢 **Apache 2.0**.
+*   **[IvanMurzak/Unity-MCP](https://github.com/IvanMurzak/Unity-MCP)**
+    *   **O que é:** Skills, ferramentas MCP e CLI que conectam agentes de IA ao Unity Editor e ao jogo em execução.
+    *   **Quando usar:** Para automatizar criação, inspeção e testes em projetos Unity com um agente.
+    *   **Licença:** 🟢 **Apache 2.0**.
+*   **[hi-godot/godot-ai](https://github.com/hi-godot/godot-ai)**
+    *   **O que é:** Servidor MCP e ferramentas que conectam agentes de IA ao editor Godot em execução para operar cenas, nós, scripts e recursos do projeto.
+    *   **Quando usar:** Para inspecionar e alterar projetos Godot por meio de clientes compatíveis com MCP.
+    *   **Licença:** 🟢 **MIT**.
+*   **[chongdashu/unreal-mcp](https://github.com/chongdashu/unreal-mcp)**
+    *   **O que é:** Servidor MCP experimental para controlar o Unreal Engine a partir de clientes de agentes de IA.
+    *   **Quando usar:** Para automatizar consultas e ações em projetos Unreal Engine 5.5+ por linguagem natural.
+    *   **Licença:** 🟢 **MIT** indicada no README; não há arquivo LICENSE na raiz do repositório.
+*   **[microsoft/TRELLIS.2](https://github.com/microsoft/TRELLIS.2)**
+    *   **O que é:** Modelo de geração imagem-para-3D que cria ativos detalhados, com topologia complexa e materiais PBR.
+    *   **Quando usar:** Para gerar modelos 3D texturizados a partir de imagens de referência.
+    *   **Licença:** 🟢 **MIT**.
+*   **[Tencent-Hunyuan/Hunyuan3D-2](https://github.com/Tencent-Hunyuan/Hunyuan3D-2)**
+    *   **O que é:** Modelos de difusão da Tencent para gerar formas e texturas de ativos 3D a partir de texto ou imagens.
+    *   **Quando usar:** Para prototipar modelos 3D a partir de prompts e imagens de referência.
+    *   **Licença:** 🟣 **Tencent Hunyuan 3D 2.0 Community License**; consulte as restrições de uso e território no arquivo LICENSE.
+*   **[VAST-AI-Research/TripoSR](https://github.com/VAST-AI-Research/TripoSR)**
+    *   **O que é:** Modelo de reconstrução rápida de objetos 3D a partir de uma única imagem.
+    *   **Quando usar:** Para gerar uma malha 3D inicial de um objeto a partir de uma imagem.
+    *   **Licença:** 🟢 **MIT**.
+*   **[VAST-AI-Research/ShaderAgent](https://github.com/VAST-AI-Research/ShaderAgent)**
+    *   **O que é:** Agente de geração de materiais procedurais que cria shaders editáveis e refina os resultados por avaliação iterativa.
+    *   **Quando usar:** Para gerar e ajustar materiais procedurais em fluxos de computação gráfica.
+    *   **Licença:** 🟢 **MIT** para o código; os arquivos `.blend` de exemplo usam **CC BY-NC-SA 3.0**.
+*   **[nerfstudio-project/nerfstudio](https://github.com/nerfstudio-project/nerfstudio)**
+    *   **O que é:** Framework colaborativo para criar, treinar e visualizar NeRFs e reconstruções de cenas 3D.
+    *   **Quando usar:** Para reconstruir ou sintetizar cenas 3D a partir de imagens e vídeos.
+    *   **Licença:** 🟢 **Apache 2.0**.
+*   **[TokisanGames/Terrain3D](https://github.com/TokisanGames/Terrain3D)**
+    *   **O que é:** Sistema de terreno editável e de alto desempenho para Godot 4, distribuído como GDExtension.
+    *   **Quando usar:** Para criar paisagens com escultura, pintura de texturas e importação de mapas de altura.
+    *   **Licença:** 🟢 **MIT**.
+*   **[jrouwe/JoltPhysics](https://github.com/jrouwe/JoltPhysics)**
+    *   **O que é:** Biblioteca C++ multi-core de física de corpos rígidos e detecção de colisões.
+    *   **Quando usar:** Para adicionar simulação de física a jogos e aplicações de realidade virtual.
+    *   **Licença:** 🟢 **MIT**.
+*   **[guillaumeblanc/ozz-animation](https://github.com/guillaumeblanc/ozz-animation)**
+    *   **O que é:** Biblioteca C++ e conjunto de ferramentas para reprodução e processamento de animações esqueléticas.
+    *   **Quando usar:** Para integrar animações de personagens em engines e aplicações 3D.
+    *   **Licença:** 🟢 **MIT**.
+*   **[recastnavigation/recastnavigation](https://github.com/recastnavigation/recastnavigation)**
+    *   **O que é:** Conjunto de ferramentas para gerar malhas de navegação (*navmeshes*) e calcular rotas em jogos.
+    *   **Quando usar:** Para criar navegação de personagens e agentes dentro de níveis 3D.
+    *   **Licença:** 🟢 **zlib**.
+*   **[zeux/meshoptimizer](https://github.com/zeux/meshoptimizer)**
+    *   **O que é:** Biblioteca C/C++ com algoritmos para otimizar, simplificar e comprimir malhas 3D.
+    *   **Quando usar:** Para reduzir o tamanho de modelos e melhorar a eficiência de renderização em GPU.
+    *   **Licença:** 🟢 **MIT**.
+
+---
+
 ## 🏠 Self-Hosted, Privacidade & Casa Inteligente
 
 A esmagadora maioria destes projetos utiliza a GPL/AGPL para garantir que contribuidores comunitários protegem o código. Pode usar, quebrar e refazer no servidor da sua casa à vontade sem stress. Só não os empacote para venda.
@@ -1213,6 +1288,39 @@ A esmagadora maioria destes projetos utiliza a GPL/AGPL para garantir que contri
     *   **O que é:** Plugin oficial do Hermes Agent que analisa um repositório em busca de vulnerabilidades e documenta evidências e cobertura.
     *   **Quando usar:** Para revisar código com modos de análise padrão, aprofundado ou focado em diferenças.
     *   **Licença:** 🟢 **Apache 2.0**
+*   **[NVIDIA/garak](https://github.com/NVIDIA/garak)**
+    *   **O que é:** Scanner de vulnerabilidades para modelos de linguagem e aplicações baseadas em LLMs, com sondas para falhas como injeção de prompt, vazamento de dados e jailbreaks.
+    *   **Quando usar:** Para executar avaliações de red team em modelos e aplicações de IA generativa sob autorização.
+    *   **Licença:** 🟢 **Apache 2.0**.
+*   **[microsoft/PyRIT](https://github.com/microsoft/PyRIT)**
+    *   **O que é:** Toolkit Python da Microsoft para identificar riscos de segurança e proteção em sistemas de IA generativa por testes automatizados, adaptativos e conduzidos por pessoas.
+    *   **Quando usar:** Para estruturar exercícios de red team e testar modelos ou aplicações de IA generativa.
+    *   **Licença:** 🟢 **MIT**.
+*   **[promptfoo/promptfoo](https://github.com/promptfoo/promptfoo)**
+    *   **O que é:** CLI e biblioteca para avaliar prompts, agentes e sistemas RAG, comparar modelos e realizar testes de red team.
+    *   **Quando usar:** Para comparar respostas e automatizar avaliações de qualidade e segurança em desenvolvimento ou CI.
+    *   **Licença:** 🟢 **MIT**.
+*   **[NVIDIA-NeMo/Guardrails](https://github.com/NVIDIA-NeMo/Guardrails)**
+    *   **O que é:** Biblioteca para adicionar controles programáveis e políticas de segurança a aplicações conversacionais com LLMs.
+    *   **Quando usar:** Para restringir tópicos, validar interações e aplicar regras de segurança em aplicações de IA.
+    *   **Licença:** 🟢 **Apache 2.0**.
+*   **[protectai/llm-guard](https://github.com/protectai/llm-guard)**
+    *   **O que é:** Toolkit de segurança para inspecionar e proteger entradas e saídas de interações com LLMs.
+    *   **Quando usar:** Para consultar scanners e técnicas de proteção de dados em fluxos com modelos de linguagem.
+    *   **Licença:** 🟢 **MIT**.
+    *   **Status:** Arquivado no GitHub; o projeto e os modelos associados não recebem manutenção ativa.
+*   **[Giskard-AI/giskard-oss](https://github.com/Giskard-AI/giskard-oss)**
+    *   **O que é:** Biblioteca open-source para avaliação, testes de red team e geração de testes para sistemas com agentes de IA e LLMs.
+    *   **Quando usar:** Para testar riscos e comportamento de agentes e aplicações com LLMs.
+    *   **Licença:** 🟢 **Apache 2.0**.
+*   **[mitre-atlas/atlas-data](https://github.com/mitre-atlas/atlas-data)**
+    *   **O que é:** Base de dados oficial do MITRE ATLAS com táticas, técnicas e casos de uso de ataques contra sistemas de IA.
+    *   **Quando usar:** Para pesquisar ameaças e mapear riscos em avaliações de segurança de sistemas de IA.
+    *   **Licença:** 🟢 **Apache 2.0**.
+*   **[GenAI-Security-Project/GenAI-LLM-Top10](https://github.com/GenAI-Security-Project/GenAI-LLM-Top10)**
+    *   **O que é:** Fonte ativa do OWASP Top 10 para aplicações com LLMs, incluindo a edição de 2026 e materiais de mitigação.
+    *   **Quando usar:** Para identificar riscos recorrentes e consultar orientações de segurança para aplicações com LLMs.
+    *   **Licença:** **CC BY-SA 4.0**.
 
 ---
 
