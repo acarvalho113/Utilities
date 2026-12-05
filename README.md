@@ -92,6 +92,10 @@ Ferramentas para rodar, construir e integrar modelos de inteligência artificial
     *   **O que é:** Plataforma local de processamento de áudio (dublagem, transcrição, TTS).
     *   **Quando usar:** Como alternativa gratuita a APIs pagas de áudio na nuvem.
     *   **Licença:** 🔴 **AGPL v3**.
+*   **[hexgrad/kokoro](https://github.com/hexgrad/kokoro)**
+    *   **O que é:** Biblioteca de inferência para o modelo aberto de texto para fala Kokoro, com 82 milhões de parâmetros.
+    *   **Quando usar:** Para gerar narração a partir de texto em projetos que executam um modelo TTS localmente.
+    *   **Licença:** 🟢 **Apache 2.0** para o código e os pesos, segundo o repositório.
 *   **[vectorize-io/hindsight](https://github.com/vectorize-io/hindsight)**
     *   **O que é:** Sistema de memória de longo prazo para agentes de IA.
     *   **Quando usar:** Para dar aos agentes a capacidade de consolidar aprendizados e fatos.
@@ -234,8 +238,8 @@ Ferramentas para rodar, construir e integrar modelos de inteligência artificial
     *   **Quando usar:** Para testar premissas de um negócio antes de investir no lançamento.
     *   **Licença:** 🟢 **MIT**
 *   **[coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills)**
-    *   **O que é:** Coleção de skills de marketing para agentes, cobrindo CRO, redação, SEO, analytics e crescimento.
-    *   **Quando usar:** Para orientar agentes em tarefas de marketing e otimização de conversão.
+    *   **O que é:** Coleção de skills de marketing para agentes, cobrindo CRO, redação, SEO técnico e on-page, SEO para mecanismos de busca com IA, analytics e crescimento.
+    *   **Quando usar:** Para orientar agentes em tarefas de marketing, otimização de conversão e melhoria da descoberta e citação de conteúdo em buscadores tradicionais e de IA.
     *   **Licença:** 🟢 **MIT**
 *   **[affaan-m/ECC](https://github.com/affaan-m/ECC)**
     *   **O que é:** Sistema de otimização de desempenho para *agent harnesses*, com ferramentas e práticas para fluxos de desenvolvimento assistidos por IA.
@@ -300,7 +304,7 @@ Ferramentas para rodar, construir e integrar modelos de inteligência artificial
 *   **[junhoyeo/tokscale](https://github.com/junhoyeo/tokscale)**
     *   **O que é:** CLI e painel para acompanhar uso de tokens e custos em vários agentes de programação.
     *   **Quando usar:** Para analisar o consumo local por ferramenta e sessão; o envio de dados para o leaderboard é opcional.
-    *   **Licenças:** CLI e núcleo sob **MIT**; aplicação web sob **AGPL v3**; conteúdo curado em `packages/frontend/src/content` sob **CC BY 4.0**.
+    *   **Licença:** CLI e núcleo sob **MIT**; aplicação web sob **AGPL v3**; conteúdo curado em `packages/frontend/src/content` sob **CC BY 4.0**.
 
 ---
 
@@ -310,9 +314,11 @@ Repositórios com skills e extensões de instruções para agentes (Cursor, Clau
 
 *   **[vercel-labs/skills (find-skills)](https://github.com/vercel-labs/skills)**
     *   **O que é:** "Meta-skill" para o agente descobrir outras skills autonomamente.
+    *   **Quando usar:** Para ajudar o agente a encontrar e carregar uma skill adequada à tarefa.
     *   **Licença:** 🟢 **MIT**
 *   **[mattpocock/skills (grill-me / improve-codebase / tdd / handoff / triage / prototype)](https://github.com/mattpocock/skills)**
     *   **O que é:** Coleção gigante de regras rígidas de arquitetura, testes e *debugging*.
+    *   **Quando usar:** Para aplicar fluxos reutilizáveis de planejamento, testes, revisão e prototipagem com agentes.
     *   **Licença:** 🟢 **MIT**
 *   **[JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman)**
     *   **O que é:** Skills e utilitários que reduzem o texto das respostas e a saída de ferramentas de agentes de programação, preservando o conteúdo técnico.
@@ -320,15 +326,19 @@ Repositórios com skills e extensões de instruções para agentes (Cursor, Clau
     *   **Licença:** 🟢 **Apache 2.0**
 *   **[vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser)**
     *   **O que é:** Equipa o agente com um navegador real.
+    *   **Quando usar:** Para automatizar navegação, cliques, preenchimento de formulários e leitura de páginas por um agente.
     *   **Licença:** 🟢 **Apache 2.0**.
 *   **[anthropics/skills (frontend-design / canvas-design)](https://github.com/anthropics/skills)**
     *   **O que é:** Skills para orientar a criação de interfaces e de arte visual em arquivos PNG ou PDF.
+    *   **Quando usar:** Para orientar agentes na implementação de interfaces ou na criação de peças visuais estáticas.
     *   **Licença:** 🟢 **Apache 2.0** nas licenças das skills consultadas.
 *   **[cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill)**
     *   **O que é:** Auditoria de segurança *step-by-step* liderada pela Cloudflare.
+    *   **Quando usar:** Para conduzir uma revisão estruturada de segurança em uma aplicação.
     *   **Licença:** 🟢 **MIT**.
 *   **[Nutlope/hallmark](https://github.com/Nutlope/hallmark)**
     *   **O que é:** Skill para remover traços estéticos que denunciam que um site foi feito por IA.
+    *   **Quando usar:** Para revisar interfaces e reduzir padrões visuais genéricos associados a sites gerados por IA.
     *   **Licença:** 🟢 **MIT**
 *   **[uizze/uizze (anti-ui-slop)](https://github.com/uizze/uizze)**
     *   **O que é:** Skills de design para agentes, incluindo uma que ajuda a evitar interfaces genéricas e padrões visuais comuns em telas geradas por IA.
@@ -336,6 +346,7 @@ Repositórios com skills e extensões de instruções para agentes (Cursor, Clau
     *   **Licença:** 🟢 **MIT**
 *   **[nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)**
     *   **O que é:** Fornece inteligência de design para gerar landing pages comerciais completas com as cores/tipografia corretas.
+    *   **Quando usar:** Para orientar agentes na criação de landing pages com escolhas coerentes de cores e tipografia.
     *   **Licença:** 🟢 **MIT** (Totalmente permissivo para uso profissional).
 *   **[DietrichGebert/ponytail](https://github.com/dietrichgebert/ponytail)**
     *   **O que é:** Skill e conjunto de plugins que orientam agentes de IA a resolver tarefas com o mínimo de código necessário, mantendo validações, segurança e testes.
@@ -372,10 +383,6 @@ Repositórios com skills e extensões de instruções para agentes (Cursor, Clau
 *   **[expo/skills](https://github.com/expo/skills)**
     *   **O que é:** Skills oficiais da Expo para orientar agentes de IA em desenvolvimento, publicação, atualização e depuração de aplicativos Expo.
     *   **Quando usar:** Para ajudar agentes a aplicar APIs, ferramentas e práticas recomendadas do ecossistema Expo.
-    *   **Licença:** 🟢 **MIT**
-*   **[coreyhaines31/marketingskills (seo-audit / ai-seo)](https://github.com/coreyhaines31/marketingskills)**
-    *   **O que é:** Coleção de skills de marketing para agentes de IA, incluindo auditoria de SEO tradicional e otimização para respostas de buscadores de IA.
-    *   **Quando usar:** Para revisar SEO técnico e on-page ou melhorar a descoberta e citação de conteúdo em respostas de IA.
     *   **Licença:** 🟢 **MIT**
 *   **[latent-spaces/brag](https://github.com/latent-spaces/brag)**
     *   **O que é:** Skill que transforma um projeto em um vídeo curto de lançamento; inclui a variante mais enxuta `/brag-slim`.
@@ -428,12 +435,15 @@ Repositórios com skills e extensões de instruções para agentes (Cursor, Clau
 
 *   **[sindresorhus/awesome](https://github.com/sindresorhus/awesome)**
     *   **O que é:** Índice gigante que aponta para outras listas "Awesome".
+    *   **Quando usar:** Para descobrir listas curadas de ferramentas, bibliotecas e recursos sobre um tema.
     *   **Licença:** 🟢 **CC0 (Domínio Público)**
 *   **[ripienaar/free-for-dev](https://github.com/ripienaar/free-for-dev)**
     *   **O que é:** Lista de SaaS e APIs com bons *free tiers* para programadores.
+    *   **Quando usar:** Para encontrar serviços e APIs com planos gratuitos para um projeto.
     *   **Licença:** Não identificada na raiz do repositório.
 *   **[public-apis/public-apis](https://github.com/public-apis/public-apis)**
     *   **O que é:** Catálogo com milhares de APIs públicas.
+    *   **Quando usar:** Para pesquisar APIs que possam ser integradas ou usadas em protótipos.
     *   **Licença:** 🟢 **MIT**
 *   **[TodePond/GulfOfMexico](https://github.com/TodePond/GulfOfMexico)**
     *   **O que é:** Linguagem de programação experimental com regras intencionalmente absurdas, como arrays indexados a partir de -1 e comandos terminados em exclamação.
@@ -562,36 +572,47 @@ Repositórios com skills e extensões de instruções para agentes (Cursor, Clau
     *   **Licença:** 🟢 **MIT**
 *   **[devlikeapro/waha](https://github.com/devlikeapro/waha)**
     *   **O que é:** WAHA (WhatsApp HTTP API) em formato REST.
+    *   **Quando usar:** Para integrar envio e recebimento de mensagens do WhatsApp em uma aplicação ou automação.
     *   **Licença:** 🟢 **Apache 2.0** para o núcleo; funcionalidades Enterprise podem ter licença comercial própria.
 *   **[louislam/uptime-kuma](https://github.com/louislam/uptime-kuma)**
     *   **O que é:** Monitorização de uptime com interface fluida.
+    *   **Quando usar:** Para acompanhar a disponibilidade de sites, APIs e serviços em uma instância própria.
     *   **Licença:** 🟢 **MIT** (Pode usá-lo livremente ou cobrar para alojar painéis de estado para clientes).
 *   **[restic/restic](https://github.com/restic/restic)**
     *   **O que é:** Utilitário de backups ultra-seguro em Go.
+    *   **Quando usar:** Para criar cópias de segurança e restaurar dados em armazenamentos locais ou remotos.
     *   **Licença:** 🟢 **BSD-2-Clause**
 *   **[DigitalPlatDev/FreeDomain](https://github.com/DigitalPlatDev/FreeDomain)**
     *   **O que é:** Serviço para registar nomes de domínio gratuitamente.
+    *   **Quando usar:** Para obter um domínio gratuito para projetos pessoais, testes ou aprendizagem.
     *   **Licença:** 🔴 **AGPL v3** (os domínios continuam sujeitos às regras da ICANN e dos registradores).
 *   **[reacherhq/check-if-email-exists](https://github.com/reacherhq/check-if-email-exists)**
     *   **O que é:** Verificador de emails assíncrono via SMTP.
+    *   **Quando usar:** Para verificar endereços de e-mail em cadastros ou listas antes de enviar mensagens.
     *   **Licença:** 🟢 **MIT**.
 *   **[pranshuparmar/witr](https://github.com/pranshuparmar/witr)**
     *   **O que é:** CLI para diagnosticar a árvore de arranque de processos.
+    *   **Quando usar:** Para investigar qual processo iniciou outro e entender a cadeia de execução.
     *   **Licença:** 🟢 **Apache 2.0**.
 *   **[nilbuild/developer-roadmap](https://github.com/nilbuild/developer-roadmap)**
     *   **O que é:** Guias, recursos educativos e mapas (*roadmaps*) interativos e passo a passo criados para auxiliar os programadores no crescimento das suas carreiras, cobrindo vertentes como *front-end*, *back-end*, inteligência artificial e até o Claude Code.
+    *   **Quando usar:** Para planejar o aprendizado e acompanhar competências de desenvolvimento que pretende adquirir.
     *   **Licença:** Não identificada no repositório.
 *   **[EbookFoundation/free-programming-books](https://github.com/EbookFoundation/free-programming-books)**
     *   **O que é:** Uma imensa lista curada contendo milhares de livros e recursos gratuitos sobre programação. Possui coleções separadas por língua, abrigando mais de 170 livros e 300 cursos apenas na secção dedicada a português.
+    *   **Quando usar:** Para encontrar livros, cursos e outros materiais gratuitos de programação por assunto ou idioma.
     *   **Licença:** 🟢 **CC-BY-4.0** (Conteúdo educacional em licença livre de partilha).
 *   **[donnemartin/system-design-primer](https://github.com/donnemartin/system-design-primer)**
     *   **O que é:** Um repositório que serve de guia intensivo para quem pretende perceber como as aplicações em grande escala (apps gigantes) são desenhadas e como aguentam milhares (ou milhões) de utilizadores simultâneos.
+    *   **Quando usar:** Para estudar arquitetura de sistemas distribuídos e preparar-se para entrevistas de system design.
     *   **Licença:** 🟢 **CC BY 4.0** (licença do conteúdo).
 *   **[jlevy/the-art-of-command-line](https://github.com/jlevy/the-art-of-command-line)**
     *   **O que é:** Um guia compilado numa única página (com tradução para português) idealizado para ensinar de forma prática o uso de comandos e atalhos essenciais no terminal.
+    *   **Quando usar:** Para consultar comandos e atalhos de terminal durante tarefas de desenvolvimento ou administração.
     *   **Licença:** 🟢 **CC-BY-SA** (Documentação livre e aberta à comunidade).
 *   **[practical-tutorials/project-based-learning](https://github.com/practical-tutorials/project-based-learning)**
     *   **O que é:** Uma coleção organizada de tutoriais que assentam no desenvolvimento completo de projetos.
+    *   **Quando usar:** Para escolher projetos práticos e aprender construindo aplicações completas.
     *   **Licença:** 🟢 **MIT** (Os links apontam para projetos de diversas origens, mas a curadoria possui permissões abertas).
 *   **[chrisgreg/boop](https://github.com/chrisgreg/boop)**
     *   **O que é:** Uma caixa de entrada de notificações minúscula e *self-hosted* para programadores. Funciona com um único binário Go e envia alertas diretamente do seu servidor para a rede de notificações da Apple (APNs), sem recurso a contas ou serviços de terceiros.
@@ -622,12 +643,15 @@ Atenção especial nesta categoria, pois muitas destas empresas sobrevivem vende
 
 *   **[calcom/cal.diy](https://github.com/calcom/cal.diy)**
     *   **O que é:** Plataforma open-source de agendamento de reuniões, atualmente apresentada como Cal.diy.
+    *   **Quando usar:** Para hospedar uma solução de agendamento de reuniões ou integrar reservas em uma aplicação.
     *   **Licença:** 🟢 **MIT**.
 *   **[refinedev/refine](https://github.com/refinedev/refine)**
     *   **O que é:** Meta-framework em React para construir CRMs e Dashboards.
+    *   **Quando usar:** Para acelerar a criação de CRMs, dashboards e aplicações administrativas em React.
     *   **Licença:** 🟢 **MIT** (100% permissivo para construir os seus SaaS comerciais).
 *   **[payloadcms/payload](https://github.com/payloadcms/payload)**
     *   **O que é:** Headless CMS moderno com base em Node e React.
+    *   **Quando usar:** Para gerir conteúdo de sites e aplicações por meio de um CMS integrado ao ecossistema Node e React.
     *   **Licença:** 🟢 **MIT** (Anteriormente era restritivo, mas agora é livre para uso comercial irrestrito).
 *   **[vercel/next-forge](https://github.com/vercel/next-forge)**
     *   **O que é:** Template de monorepo com Turborepo para iniciar aplicações Next.js prontas para produção.
@@ -635,24 +659,43 @@ Atenção especial nesta categoria, pois muitas destas empresas sobrevivem vende
     *   **Licença:** 🟢 **MIT**
 *   **[supabase/supabase](https://github.com/supabase/supabase)**
     *   **O que é:** A alternativa ao Firebase com Postgres.
+    *   **Quando usar:** Para usar PostgreSQL como backend de aplicações sem montar todos os serviços separadamente.
     *   **Licença:** 🟢 **Apache 2.0** (Alojamento e comercialização do seu código são totalmente seguros).
+*   **[baserow/baserow](https://github.com/baserow/baserow)**
+    *   **O que é:** Plataforma no-code de dados para criar bases, automações, aplicações e dashboards, disponível na nuvem ou em instalação própria.
+    *   **Quando usar:** Para montar aplicações e fluxos sobre dados estruturados ou usar uma alternativa ao Airtable.
+    *   **Licença:** 🟢 **MIT** fora de `docs/`, `premium/` e `enterprise/`; a documentação usa CC BY-SA 4.0 e os diretórios especiais têm termos próprios.
 *   **[umami-software/umami](https://github.com/umami-software/umami)**
     *   **O que é:** Web analytics simples e focado em privacidade.
+    *   **Quando usar:** Para acompanhar o tráfego de sites com analytics focado em privacidade.
     *   **Licença:** 🟢 **MIT** (Pode usá-lo ou até mesmo criar um SaaS e vender analíticas web com a plataforma deles por trás).
 *   **[triggerdotdev/trigger.dev](https://github.com/triggerdotdev/trigger.dev)**
     *   **O que é:** Orquestrador de tarefas (*background jobs*) em código.
+    *   **Quando usar:** Para executar tarefas demoradas, agendadas ou acionadas por eventos fora do ciclo de uma requisição web.
     *   **Licença:** 🟢 **Apache 2.0**
 *   **[fleetbase/fleetbase](https://github.com/fleetbase/fleetbase)**
     *   **O que é:** Sistema logístico (gestão de frotas e e-commerce).
+    *   **Quando usar:** Para estudar ou operar aplicações de gestão de frotas e processos logísticos.
     *   **Licença:** 🔴 **AGPL v3**.
+*   **[medusajs/medusa](https://github.com/medusajs/medusa)**
+    *   **O que é:** Plataforma de comércio digital com framework para lojas, marketplaces e operações B2B ou DTC.
+    *   **Quando usar:** Para adicionar catálogo, carrinho, pedidos e pagamentos a uma solução de e-commerce personalizada.
+    *   **Licença:** 🟢 **MIT** fora dos materiais identificados como Enterprise, que exigem licença comercial.
 *   **[n8n-io/n8n](https://github.com/n8n-io/n8n)**
     *   **O que é:** Ferramenta *self-hosted* de automação e fluxos de trabalho (estilo Zapier).
+    *   **Quando usar:** Para conectar serviços e automatizar workflows em uma instalação própria.
     *   **Licença:** 🟣 **Sustainable Use License (fair-code)**; restringe oferecer o próprio n8n como serviço hospedado ou gerido. Ficheiros Enterprise têm licença separada; consulte o LICENSE.
+*   **[activepieces/activepieces](https://github.com/activepieces/activepieces)**
+    *   **O que é:** Plataforma de automação de workflows e agentes de IA, com conectores para serviços e ferramentas MCP.
+    *   **Quando usar:** Para conectar aplicações e automatizar processos visuais sem escrever integrações do zero.
+    *   **Licença:** 🟢 **MIT** fora dos diretórios Enterprise indicados no LICENSE, que têm termos próprios.
 *   **[twentyhq/twenty](https://github.com/twentyhq/twenty)**
     *   **O que é:** CRM de código aberto em Postgres.
+    *   **Quando usar:** Para organizar contatos, contas e processos comerciais em um CRM próprio.
     *   **Licença:** 🔴 **AGPL v3** para a maior parte do código; ficheiros marcados Enterprise têm licença comercial e alguns pacotes usam MIT.
 *   **[chatwoot/chatwoot](https://github.com/chatwoot/chatwoot)**
     *   **O que é:** Plataforma de atendimento de mensagens omnicanal.
+    *   **Quando usar:** Para centralizar conversas de suporte ao cliente em diferentes canais.
     *   **Licença:** 🟢 **MIT** fora de `enterprise/`; a pasta Enterprise e componentes de terceiros têm termos próprios.
 *   **[mrifqidaffaaditya/WA-AKG](https://github.com/mrifqidaffaaditya/WA-AKG)**
     *   **O que é:** Um *gateway* e painel de controlo de WhatsApp *self-hosted*, desenvolvido com Next.js 15, Baileys e Prisma.
@@ -805,12 +848,15 @@ Atenção especial nesta categoria, pois muitas destas empresas sobrevivem vende
 
 *   **[D4Vinci/Scrapling](https://github.com/D4Vinci/Scrapling)**
     *   **O que é:** Framework Python de web scraping adaptativo, com recursos para lidar com mudanças no HTML e mecanismos anti-bot.
+    *   **Quando usar:** Para extrair dados de páginas web que mudam com frequência em coletas autorizadas.
     *   **Licença:** 🟢 **BSD 3-Clause**.
 *   **[gosom/google-maps-scraper](https://github.com/gosom/google-maps-scraper)**
     *   **O que é:** Raspa dados de comércio locais.
+    *   **Quando usar:** Para coletar informações de estabelecimentos locais em pesquisas autorizadas.
     *   **Licença:** 🟢 **MIT**
 *   **[FujiwaraChoki/MoneyPrinterV2](https://github.com/FujiwaraChoki/MoneyPrinterV2)**
     *   **O que é:** Geração autónoma de vídeos curtos em lote (TikTok/Shorts).
+    *   **Quando usar:** Para automatizar a produção de vídeos curtos em lote.
     *   **Licença:** 🔴 **AGPL v3**.
 *   **[harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo)**
     *   **O que é:** Ferramenta que gera vídeos curtos a partir de um tema ou palavra-chave usando modelos de IA.
@@ -818,6 +864,7 @@ Atenção especial nesta categoria, pois muitas destas empresas sobrevivem vende
     *   **Licença:** 🟢 **MIT**
 *   **[firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)**
     *   **O que é:** Web crawler otimizado para recolher conteúdo em Markdown para alimentar LLMs.
+    *   **Quando usar:** Para extrair conteúdo de páginas em formato adequado a busca, RAG ou processamento por LLMs.
     *   **Licença:** 🔴 **AGPL v3** (Se vai colocar o Firecrawl no *backend* do seu micro-SaaS para raspar dados para o cliente final, e o sistema interagir via API pública exposta, corre riscos com a AGPL. Melhor usar a API oficial paga deles em produção).
 *   **[tonhowtf/omniget](https://github.com/tonhowtf/omniget)**
     *   **O que é:** Uma aplicação de ambiente de trabalho de código aberto (disponível para Windows, macOS e Linux) que permite transferir cursos online (Udemy, Hotmart, Kiwify, etc.), vídeos, áudio e livros de mais de 1800 plataformas de forma nativa e sem a utilização da linha de comandos.
@@ -938,6 +985,7 @@ Atenção especial nesta categoria, pois muitas destas empresas sobrevivem vende
     *   **Licença:** 🟢 **Apache 2.0**.
 *   **[danielgatis/rembg](https://github.com/danielgatis/rembg)**
     *   **O que é:** Removedor de fundo de imagem via IA.
+    *   **Quando usar:** Para remover fundos de imagens em um fluxo de edição ou processamento em lote.
     *   **Licença:** 🟢 **MIT**
 *   **[senlindesign/taste-skill](https://github.com/senlindesign/taste-skill)**
     *   **O que é:** Skill que analisa a linguagem visual de sites e extrai tokens de design e decisões de estilo.
@@ -945,12 +993,19 @@ Atenção especial nesta categoria, pois muitas destas empresas sobrevivem vende
     *   **Licença:** Não identificada no repositório.
 *   **[cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design)**
     *   **O que é:** Alternativa ao Lucidchart que extrai o estilo CSS da marca.
+    *   **Quando usar:** Para criar diagramas alinhados à identidade visual de uma marca usando o estilo extraído do site.
     *   **Licença:** 🟢 **MIT**
 *   **[upscayl/upscayl](https://github.com/upscayl/upscayl)**
     *   **O que é:** Ampliação/Upscale de imagem na máquina local.
+    *   **Quando usar:** Para ampliar imagens localmente sem enviá-las a um serviço na nuvem.
     *   **Licença:** 🔴 **AGPL v3** (Pode usar no seu PC livremente, mas não faça um "SaaS de Upscale" a cobrar sem abrir o código do SaaS).
+*   **[xinntao/Real-ESRGAN](https://github.com/xinntao/Real-ESRGAN)**
+    *   **O que é:** Algoritmos de super-resolução e restauração de imagens e vídeos, com modelos para ampliar e reduzir ruído.
+    *   **Quando usar:** Para restaurar ou ampliar imagens e vídeos com inferência local.
+    *   **Licença:** 🟢 **BSD 3-Clause**
 *   **[penpot/penpot](https://github.com/penpot/penpot)**
     *   **O que é:** Alternativa viável e livre ao Figma.
+    *   **Quando usar:** Para desenhar interfaces, criar protótipos e colaborar em projetos de design.
     *   **Licença:** 🟡 **MPL 2.0** (Pode alojar no seu servidor de forma gratuita para a sua empresa usar sem restrições sobre os ficheiros criados).
 *   **[meta/astryx](https://github.com/meta/astryx)**
     *   **O que é:** Sistema de design personalizável para React, com componentes acessíveis, temas e ferramentas para desenvolvedores e agentes de IA.
@@ -969,30 +1024,39 @@ A esmagadora maioria destes projetos utiliza a GPL/AGPL para garantir que contri
 
 *   **[paperless-ngx/paperless-ngx](https://github.com/paperless-ngx/paperless-ngx)**
     *   **O que é:** Gestor de PDFs OCR e notas fiscais locais.
+    *   **Quando usar:** Para digitalizar, organizar e pesquisar documentos em uma instalação própria.
     *   **Licença:** 🟠 **GPL v3**
 *   **[karakeep-app/karakeep](https://github.com/karakeep-app/karakeep)**
     *   **O que é:** Guardar links/vídeos (*Bookmark everything*).
+    *   **Quando usar:** Para salvar e consultar links e vídeos em uma biblioteca pessoal auto-hospedada.
     *   **Licença:** 🔴 **AGPL v3**
 *   **[dani-garcia/vaultwarden](https://github.com/dani-garcia/vaultwarden)**
     *   **O que é:** Gestor de senhas super-leve (API Bitwarden).
+    *   **Quando usar:** Para hospedar um servidor leve compatível com clientes Bitwarden.
     *   **Licença:** 🔴 **AGPL v3** por padrão; o diretório `bitwarden_license/` usa Bitwarden License v1.
 *   **[anyproto/anytype-ts](https://github.com/anyproto/anytype-ts)**
     *   **O que é:** Alternativa focada em privacidade ao Notion.
+    *   **Quando usar:** Para organizar conhecimento e documentos em um espaço de trabalho com foco em privacidade.
     *   **Licença:** 🟣 **Any Source Available License** (Livre para uso próprio, restrita para SaaS de terceiros).
 *   **[AdguardTeam/AdGuardHome](https://github.com/AdguardTeam/AdGuardHome)**
     *   **O que é:** DNS e bloqueador de publicidade à escala da rede local.
+    *   **Quando usar:** Para filtrar anúncios e domínios indesejados para os dispositivos de uma rede doméstica.
     *   **Licença:** 🟠 **GPL v3**
 *   **[syncthing/syncthing](https://github.com/syncthing/syncthing)**
     *   **O que é:** Sincronização de ficheiros P2P (estilo DropBox).
+    *   **Quando usar:** Para manter pastas sincronizadas entre dispositivos sem depender de um serviço centralizado de armazenamento.
     *   **Licença:** 🟡 **MPL 2.0**
 *   **[home-assistant/core](https://github.com/home-assistant/core)**
     *   **O que é:** O cérebro central para toda a domótica e dispositivos da sua casa.
+    *   **Quando usar:** Para conectar e automatizar dispositivos inteligentes em uma instalação própria.
     *   **Licença:** 🟢 **Apache 2.0** (Muito generosa para a comunidade e fabricantes terceiros).
 *   **[advplyr/audiobookshelf](https://github.com/advplyr/audiobookshelf)**
     *   **O que é:** Servidor *self-hosted* focado em Audiobooks e Podcasts.
+    *   **Quando usar:** Para organizar e transmitir uma biblioteca pessoal de audiolivros e podcasts.
     *   **Licença:** 🟠 **GPL v3**
 *   **[Stirling-Tools/Stirling-PDF](https://github.com/Stirling-Tools/Stirling-PDF)**
     *   **O que é:** Ferramenta canivete-suíço para manipular PDFs sem depender da Cloud.
+    *   **Quando usar:** Para realizar operações comuns em PDFs mantendo os arquivos em uma instância própria.
     *   **Licença:** 🟠 **GPL v3**
 *   **[we-promise/sure](https://github.com/we-promise/sure)**
     *   **O que é:** Aplicação de finanças pessoais que pode ser auto-hospedada; é um fork comunitário do projeto Maybe Finance.
@@ -1024,10 +1088,25 @@ A esmagadora maioria destes projetos utiliza a GPL/AGPL para garantir que contri
     *   **Quando usar:** Para consultar recomendações durante o desenvolvimento e revisão de sistemas.
     *   **Licença:** CC-BY-SA 4.0
 *   **[semgrep/semgrep](https://github.com/semgrep/semgrep)**
+    *   **O que é:** Ferramenta de análise estática que procura padrões de bugs e vulnerabilidades no código-fonte.
+    *   **Quando usar:** Para incluir verificações SAST em revisões de código ou pipelines de CI.
+    *   **Licença:** 🟠 **LGPL 2.1**
 *   **[google/osv-scanner](https://github.com/google/osv-scanner)**
+    *   **O que é:** Scanner de vulnerabilidades de dependências que consulta os dados do OSV.
+    *   **Quando usar:** Para verificar dependências e arquivos de lock em busca de vulnerabilidades conhecidas.
+    *   **Licença:** 🟢 **Apache 2.0**
 *   **[zizmorcore/zizmor](https://github.com/zizmorcore/zizmor)**
+    *   **O que é:** Analisador estático de segurança para CI/CD, incluindo workflows do GitHub Actions.
+    *   **Quando usar:** Para detectar riscos de segurança em workflows antes de integrá-los ou executá-los.
+    *   **Licença:** 🟢 **MIT**
 *   **[bridgecrewio/checkov](https://github.com/bridgecrewio/checkov)**
+    *   **O que é:** Scanner de infraestrutura como código, imagens de contêiner e pacotes para encontrar configurações inseguras e vulnerabilidades.
+    *   **Quando usar:** Para revisar Terraform, Kubernetes e outras configurações antes da implantação.
+    *   **Licença:** 🟢 **Apache 2.0**
 *   **[anchore/grype](https://github.com/anchore/grype)**
+    *   **O que é:** Scanner de vulnerabilidades para imagens de contêiner e sistemas de arquivos.
+    *   **Quando usar:** Para localizar vulnerabilidades conhecidas em imagens e arquivos antes de distribuir ou implantar.
+    *   **Licença:** 🟢 **Apache 2.0**
 *   **[danielmiessler/SecLists](https://github.com/danielmiessler/SecLists)**
     *   **O que é:** Coleção de listas de nomes, URLs, senhas e payloads usada em testes de segurança.
     *   **Quando usar:** Em avaliações autorizadas de aplicações e infraestrutura.
