@@ -394,6 +394,10 @@ Ferramentas para rodar, construir e integrar modelos de inteligência artificial
     *   **O que é:** Lista curada de agentes autônomos de IA e projetos relacionados.
     *   **Quando usar:** Para descobrir projetos de agentes, comparar abordagens e encontrar referências.
     *   **Licença:** **CC BY-NC-SA 4.0**; uso não comercial e compartilhamento de adaptações sob a mesma licença.
+*   **[stablyai/orca](https://github.com/stablyai/orca)**
+    *   **O que é:** Aplicativo para coordenar bots e agentes de programação em workspaces paralelos, usando suas próprias assinaturas de ferramentas como Claude Code e Codex.
+    *   **Quando usar:** Para delegar tarefas de desenvolvimento a agentes em paralelo e revisar o trabalho pelo desktop, celular ou execução remota.
+    *   **Licença:** 🟢 **MIT**.
 *   **[InteraOne/InteraOne](https://github.com/InteraOne/InteraOne)**
     *   **O que é:** Alternativa open-source e self-hosted a plataformas de atendimento como Intercom e Zendesk, com agentes de IA.
     *   **Quando usar:** Para testar fluxos de suporte ao cliente com IA em uma instalação própria.
@@ -1038,6 +1042,14 @@ Atenção especial nesta categoria, pois muitas destas empresas sobrevivem vende
     *   **O que é:** Plataforma open-source baseada em PostgreSQL, Hasura GraphQL, autenticação, armazenamento e funções serverless.
     *   **Quando usar:** Como backend gerenciado ou auto-hospedável para aplicações que precisam de APIs GraphQL e serviços integrados.
     *   **Licença:** 🟢 **MIT**
+*   **[makeplane/plane](https://github.com/makeplane/plane)**
+    *   **O que é:** Plataforma de gestão de projetos com tarefas, sprints, documentos e triagem de solicitações.
+    *   **Quando usar:** Para organizar o trabalho de uma equipe em uma instância própria ou hospedada.
+    *   **Licença:** 🔴 **AGPL v3**.
+*   **[nocodb/nocodb](https://github.com/nocodb/nocodb)**
+    *   **O que é:** Plataforma no-code que oferece uma interface de planilha para bancos de dados e permite criar aplicações internas e automações.
+    *   **Quando usar:** Para explorar e organizar dados em tabelas, conectando bancos próprios ou importando planilhas.
+    *   **Licença:** 🟣 **Sustainable Use License**; permite uso interno e pessoal/não comercial, com restrições para distribuição comercial.
 *   **[rmyndharis/OpenWA](https://github.com/rmyndharis/OpenWA)**
     *   **O que é:** Gateway self-hosted que disponibiliza uma API para integrar aplicações e automações ao WhatsApp.
     *   **Quando usar:** Para prototipar integrações de mensagens em uma infraestrutura própria, observando as regras da plataforma.
@@ -1851,6 +1863,18 @@ A esmagadora maioria destes projetos utiliza a GPL/AGPL para garantir que contri
     *   **O que é:** Aplicação financeira com ferramentas de análise de mercado, pesquisa de investimentos e dados econômicos.
     *   **Quando usar:** Para explorar dados de mercado e indicadores econômicos em um terminal de análise.
     *   **Licença:** 🔴 **AGPL 3.0**.
+*   **[ReceitaFederal/calculadora-rtc-simples-nacional](https://github.com/ReceitaFederal/calculadora-rtc-simples-nacional)**
+    *   **O que é:** API REST da Receita Federal para calcular CBS e IBS em operações do Simples Nacional no contexto da Reforma Tributária do Consumo.
+    *   **Quando usar:** Para consultar a implementação de cálculos e integrar serviços que lidam com operações desse regime.
+    *   **Licença:** 🟢 **MIT**.
+*   **[ReceitaFederal/calculadora-rtc-regime-regular](https://github.com/ReceitaFederal/calculadora-rtc-regime-regular)**
+    *   **O que é:** API REST da Receita Federal para cálculos de CBS, IBS e Imposto Seletivo no regime regular, com tabelas e validações tributárias.
+    *   **Quando usar:** Para integrar cálculos e validações da Reforma Tributária do Consumo em sistemas fiscais.
+    *   **Licença:** 🟢 **MIT**.
+*   **[ReceitaFederal/calculadora-rtc-gerador-danfse](https://github.com/ReceitaFederal/calculadora-rtc-gerador-danfse)**
+    *   **O que é:** Serviço HTTP em Go que gera o PDF da DANFSe a partir do XML de uma NFS-e.
+    *   **Quando usar:** Para gerar a representação auxiliar em PDF de uma NFS-e recebida em XML.
+    *   **Licença:** 🟢 **MIT**.
 
 ## 🎯 Prospecção, Dados Comerciais & Geração de Leads
 
