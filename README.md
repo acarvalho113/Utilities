@@ -20,6 +20,26 @@ Antes de integrar um repositório no seu código, verifique o tipo de licença:
 
 Ferramentas para rodar, construir e integrar modelos de inteligência artificial.
 
+*   **[upstash/context7](https://github.com/upstash/context7)**
+    *   **O que é:** Servidor MCP que fornece documentação atualizada de bibliotecas a agentes de código.
+    *   **Quando usar:** Consultar APIs e exemplos durante a programação.
+    *   **Licença:** 🟢 **MIT**.
+*   **[ComposioHQ/composio](https://github.com/ComposioHQ/composio)**
+    *   **O que é:** Plataforma de integrações e ferramentas para agentes de IA.
+    *   **Quando usar:** Conectar agentes a serviços externos com autenticação e ações.
+    *   **Licença:** 🟢 **MIT**.
+*   **[stripe/ai](https://github.com/stripe/ai)**
+    *   **O que é:** Ferramentas da Stripe para integrar pagamentos e APIs a agentes de IA.
+    *   **Quando usar:** Desenvolver agentes que interagem com serviços da Stripe.
+    *   **Licença:** 🟢 **MIT**.
+*   **[elevenlabs/elevenlabs-mcp](https://github.com/elevenlabs/elevenlabs-mcp)**
+    *   **O que é:** Servidor MCP da ElevenLabs para recursos de voz. O projeto está arquivado.
+    *   **Quando usar:** Consultar a integração de voz existente e avaliar alternativas mantidas.
+    *   **Licença:** 🟢 **MIT**.
+*   **[magnitudedev/magnitude](https://github.com/magnitudedev/magnitude)**
+    *   **O que é:** Motor de inferência de código aberto que distribui modelos entre GPU, RAM e SSD.
+    *   **Quando usar:** Avaliar a execução local de modelos em máquinas com recursos variados.
+    *   **Licença:** 🟢 **Apache 2.0**.
 *   **[ollama/ollama](https://github.com/ollama/ollama)**
     *   **O que é:** Uma ferramenta para rodar modelos de linguagem grandes (LLMs) diretamente na máquina local.
     *   **Quando usar:** Quando quiser interagir ou desenvolver com IA de forma gratuita, offline e com total privacidade.
@@ -409,6 +429,70 @@ Ferramentas para rodar, construir e integrar modelos de inteligência artificial
 
 Repositórios com skills e extensões de instruções para agentes (Cursor, Claude, Codex, etc.). Alguns incluem ferramentas e código além de ficheiros de texto; confira a licença e os requisitos de cada projeto antes de usar.
 
+*   **[Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill)**
+    *   **O que é:** Skills de direção visual para agentes de programação, com referências e verificação no navegador.
+    *   **Quando usar:** Orientar a criação de interfaces com maior cuidado visual.
+    *   **Licença:** 🟢 **MIT**.
+*   **[tt-a1i/archify](https://github.com/tt-a1i/archify)**
+    *   **O que é:** Ferramenta para explorar a arquitetura de bases de código com diagramas.
+    *   **Quando usar:** Entender a estrutura de um projeto antes de modificá-lo.
+    *   **Licença:** 🟢 **Apache 2.0**.
+*   **[KnowifyLab/Understand-Anything](https://github.com/KnowifyLab/Understand-Anything)**
+    *   **O que é:** Skill que transforma código em um grafo de conhecimento interativo.
+    *   **Quando usar:** Explorar relações entre componentes e fazer perguntas sobre o projeto.
+    *   **Licença:** 🟢 **MIT**.
+*   **[AgriciDaniel/claude-seo](https://github.com/AgriciDaniel/claude-seo)**
+    *   **O que é:** Conjunto de skills para auditoria e planejamento de SEO.
+    *   **Quando usar:** Revisar a presença orgânica de um site com um agente.
+    *   **Licença:** 🟢 **MIT**.
+*   **[AgriciDaniel/claude-blog](https://github.com/AgriciDaniel/claude-blog)**
+    *   **O que é:** Skills para planejar e produzir conteúdo de blog com Claude.
+    *   **Quando usar:** Organizar a criação e revisão de artigos.
+    *   **Licença:** 🟢 **MIT**.
+*   **[zubair-trabzada/geo-seo-claude](https://github.com/zubair-trabzada/geo-seo-claude)**
+    *   **O que é:** Skill voltada a SEO e visibilidade em respostas de mecanismos generativos.
+    *   **Quando usar:** Avaliar conteúdo para buscas tradicionais e respostas de IA.
+    *   **Licença:** 🟢 **MIT**.
+*   **[Ryze-AI-Adgent/open-seo-mcp-claude-skills](https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills)**
+    *   **O que é:** Skills de SEO para uso com o servidor MCP da Ryze AI.
+    *   **Quando usar:** Executar análises de SEO com os dados disponíveis na integração.
+    *   **Licença:** 🟢 **MIT**.
+*   **[zubair-trabzada/ai-marketing-claude](https://github.com/zubair-trabzada/ai-marketing-claude)**
+    *   **O que é:** Skills de marketing para agentes Claude.
+    *   **Quando usar:** Apoiar planejamento e produção de campanhas.
+    *   **Licença:** 🟢 **MIT**.
+*   **[ericosiu/ai-marketing-skills](https://github.com/ericosiu/ai-marketing-skills)**
+    *   **O que é:** Coleção de skills para tarefas de marketing com agentes.
+    *   **Quando usar:** Reutilizar orientações de marketing em diferentes projetos.
+    *   **Licença:** 🟢 **MIT**.
+*   **[charlie947/social-media-skills](https://github.com/charlie947/social-media-skills)**
+    *   **O que é:** Coleção de skills para produção e gestão de conteúdo em redes sociais.
+    *   **Quando usar:** Padronizar tarefas de conteúdo social com agentes.
+    *   **Licença:** 🟢 **MIT**.
+*   **[vyralcontent/content-skills](https://github.com/vyralcontent/content-skills)**
+    *   **O que é:** Skills para criação de conteúdo de vídeo curto.
+    *   **Quando usar:** Planejar e produzir peças para redes sociais.
+    *   **Licença:** 🟢 **MIT**.
+*   **[czlonkowski/n8n-skills](https://github.com/czlonkowski/n8n-skills)**
+    *   **O que é:** Skills para orientar agentes na criação de workflows n8n.
+    *   **Quando usar:** Desenvolver e revisar automações no n8n.
+    *   **Licença:** 🟢 **MIT**.
+*   **[anthropics/knowledge-work-plugins](https://github.com/anthropics/knowledge-work-plugins)**
+    *   **O que é:** Plugins da Anthropic para tarefas de trabalho com conhecimento.
+    *   **Quando usar:** Explorar fluxos reutilizáveis de trabalho em diferentes áreas.
+    *   **Licença:** 🟢 **Apache 2.0**.
+*   **[viclaranja/hormozi-ai-skill](https://github.com/viclaranja/hormozi-ai-skill)**
+    *   **O que é:** Skill de análise de ofertas e marketing inspirada em materiais de Alex Hormozi.
+    *   **Quando usar:** Revisar propostas comerciais e posicionamento. Materiais de terceiros têm direitos próprios.
+    *   **Licença:** 🟢 **MIT (código do repositório)**.
+*   **[wondelai/skills](https://github.com/wondelai/skills)**
+    *   **O que é:** Coleção de skills de negócios, marketing, design e programação.
+    *   **Quando usar:** Reutilizar instruções especializadas em agentes.
+    *   **Licença:** 🟢 **MIT**.
+*   **[RinDig/icm-architect](https://github.com/RinDig/icm-architect)**
+    *   **O que é:** Skill para estruturar espaços de trabalho e contexto de agentes.
+    *   **Quando usar:** Planejar uma organização de arquivos e instruções para agentes.
+    *   **Licença:** 🟢 **MIT**.
 *   **[vercel-labs/skills (find-skills)](https://github.com/vercel-labs/skills)**
     *   **O que é:** "Meta-skill" para o agente descobrir outras skills autonomamente.
     *   **Quando usar:** Para ajudar o agente a encontrar e carregar uma skill adequada à tarefa.
@@ -842,6 +926,10 @@ Repositórios com skills e extensões de instruções para agentes (Cursor, Clau
 
 Atenção especial nesta categoria, pois muitas destas empresas sobrevivem vendendo as versões *cloud* pagas e utilizam licenças protetivas no código aberto para impedir que gigantes como a AWS (ou você) as transformem num SaaS concorrente de graça.
 
+*   **[gitroomhq/postiz-app](https://github.com/gitroomhq/postiz-app)**
+    *   **O que é:** Plataforma de código aberto para agendamento e gestão de redes sociais.
+    *   **Quando usar:** Centralizar a publicação de conteúdo em diferentes canais.
+    *   **Licença:** 🔴 **AGPL v3**.
 *   **[calcom/cal.diy](https://github.com/calcom/cal.diy)**
     *   **O que é:** Plataforma open-source de agendamento de reuniões, atualmente apresentada como Cal.diy.
     *   **Quando usar:** Para hospedar uma solução de agendamento de reuniões ou integrar reservas em uma aplicação.
@@ -1063,6 +1151,30 @@ Atenção especial nesta categoria, pois muitas destas empresas sobrevivem vende
 
 ## 🕷️ Extração de Dados & Automação
 
+*   **[firecrawl/firecrawl-mcp-server](https://github.com/firecrawl/firecrawl-mcp-server)**
+    *   **O que é:** Servidor MCP do Firecrawl para busca, extração e rastreamento de páginas.
+    *   **Quando usar:** Fornecer conteúdo web a agentes em coletas autorizadas.
+    *   **Licença:** 🟢 **MIT**.
+*   **[exa-labs/exa-mcp-server](https://github.com/exa-labs/exa-mcp-server)**
+    *   **O que é:** Servidor MCP para pesquisa na web com a Exa.
+    *   **Quando usar:** Adicionar busca web a fluxos de agentes.
+    *   **Licença:** 🟢 **MIT**.
+*   **[taylorwilsdon/google_workspace_mcp](https://github.com/taylorwilsdon/google_workspace_mcp)**
+    *   **O que é:** Servidor MCP para serviços do Google Workspace.
+    *   **Quando usar:** Integrar documentos, agenda e outros serviços do Workspace a agentes.
+    *   **Licença:** 🟢 **MIT**.
+*   **[resend/resend-mcp](https://github.com/resend/resend-mcp)**
+    *   **O que é:** Servidor MCP da Resend para operações de e-mail.
+    *   **Quando usar:** Integrar recursos de envio de e-mails a agentes.
+    *   **Licença:** 🟢 **MIT**.
+*   **[czlonkowski/n8n-mcp](https://github.com/czlonkowski/n8n-mcp)**
+    *   **O que é:** Servidor MCP para consultar nós e construir workflows n8n.
+    *   **Quando usar:** Auxiliar agentes a montar e validar automações.
+    *   **Licença:** 🟢 **MIT**.
+*   **[microsoft/playwright-mcp](https://github.com/microsoft/playwright-mcp)**
+    *   **O que é:** Servidor MCP do Playwright para controlar navegadores.
+    *   **Quando usar:** Permitir testes e navegação de aplicações por agentes.
+    *   **Licença:** 🟢 **Apache 2.0**.
 *   **[D4Vinci/Scrapling](https://github.com/D4Vinci/Scrapling)**
     *   **O que é:** Framework Python de web scraping adaptativo, com recursos para lidar com mudanças no HTML e mecanismos anti-bot.
     *   **Quando usar:** Para extrair dados de páginas web que mudam com frequência em coletas autorizadas.
@@ -1216,6 +1328,18 @@ Atenção especial nesta categoria, pois muitas destas empresas sobrevivem vende
 
 ## 🎨 Design e UI
 
+*   **[VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md)**
+    *   **O que é:** Coleção de arquivos DESIGN.md com referências de sistemas visuais.
+    *   **Quando usar:** Consultar diretrizes visuais para interfaces e agentes de design.
+    *   **Licença:** 🟢 **MIT**.
+*   **[remotion-dev/remotion](https://github.com/remotion-dev/remotion)**
+    *   **O que é:** Framework React para criar vídeos programaticamente.
+    *   **Quando usar:** Produzir vídeos e animações com componentes React.
+    *   **Licença:** 🟣 **Remotion License (termos próprios para uso empresarial)**.
+*   **[zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip)**
+    *   **O que é:** Ferramenta local de IA para recortar vídeos, com integração MCP.
+    *   **Quando usar:** Preparar clipes a partir de vídeos longos.
+    *   **Licença:** 🟢 **MIT**.
 *   **[nexu-io/open-design](https://github.com/nexu-io/open-design)**
     *   **O que é:** Workspace de design colaborativo, local-first, com agente de IA para criar protótipos, animações, sites, aplicações, dashboards, apresentações, imagens e vídeos.
     *   **Quando usar:** Para criar e iterar artefactos de design com uma equipa e agentes de IA num ambiente local-first.
@@ -1542,6 +1666,14 @@ A esmagadora maioria destes projetos utiliza a GPL/AGPL para garantir que contri
 
 ## 🔐 Segurança, Pentest & OSINT
 
+*   **[elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter)**
+    *   **O que é:** Coleção de skills de segurança para revisão de aplicações por agentes.
+    *   **Quando usar:** Apoiar avaliações de segurança autorizadas.
+    *   **Licença:** 🟢 **MIT**.
+*   **[Infisical/infisical](https://github.com/Infisical/infisical)**
+    *   **O que é:** Plataforma de gestão de segredos, certificados e acesso a credenciais.
+    *   **Quando usar:** Centralizar segredos de aplicações e ambientes.
+    *   **Licença:** 🟣 **MIT no código principal; diretório ee/ sob licença empresarial**.
 *   **[OWASP/CheatSheetSeries](https://github.com/OWASP/CheatSheetSeries)**
     *   **O que é:** Guias concisos de boas práticas para segurança de aplicações.
     *   **Quando usar:** Para consultar recomendações durante o desenvolvimento e revisão de sistemas.
@@ -1859,6 +1991,10 @@ A esmagadora maioria destes projetos utiliza a GPL/AGPL para garantir que contri
 
 ## 📈 Finanças & Mercados
 
+*   **[gabrielbuzziv/emissor-nfse-nacional](https://github.com/gabrielbuzziv/emissor-nfse-nacional)**
+    *   **O que é:** Emissor de NFS-e nacional com integração à API do sistema nacional.
+    *   **Quando usar:** Avaliar a emissão de notas fiscais de serviço em aplicações brasileiras.
+    *   **Licença:** 🟢 **MIT**.
 *   **[Fincept-Corporation/FinceptTerminal](https://github.com/Fincept-Corporation/FinceptTerminal)**
     *   **O que é:** Aplicação financeira com ferramentas de análise de mercado, pesquisa de investimentos e dados econômicos.
     *   **Quando usar:** Para explorar dados de mercado e indicadores econômicos em um terminal de análise.
@@ -1878,6 +2014,34 @@ A esmagadora maioria destes projetos utiliza a GPL/AGPL para garantir que contri
 
 ## 🎯 Prospecção, Dados Comerciais & Geração de Leads
 
+*   **[AminForou/mcp-gsc](https://github.com/AminForou/mcp-gsc)**
+    *   **O que é:** Servidor MCP para consultar dados do Google Search Console.
+    *   **Quando usar:** Analisar consultas e desempenho orgânico com agentes.
+    *   **Licença:** 🟢 **MIT**.
+*   **[dataforseo/mcp-server-typescript](https://github.com/dataforseo/mcp-server-typescript)**
+    *   **O que é:** Servidor MCP em TypeScript para a API DataForSEO.
+    *   **Quando usar:** Consultar dados de SEO e marketing em fluxos de agentes.
+    *   **Licença:** 🟢 **Apache 2.0**.
+*   **[PostHog/mcp](https://github.com/PostHog/mcp)**
+    *   **O que é:** Servidor MCP do PostHog para análise de produtos. Repositório arquivado.
+    *   **Quando usar:** Consultar a integração existente com dados de produto.
+    *   **Licença:** 🟢 **MIT**.
+*   **[pipeboard-co/meta-ads-mcp](https://github.com/pipeboard-co/meta-ads-mcp)**
+    *   **O que é:** Servidor MCP para anúncios da Meta. Repositório arquivado.
+    *   **Quando usar:** Consultar a integração com campanhas da Meta.
+    *   **Licença:** 🟣 **BSL 1.1 (restrições de produção; consulte os termos)**.
+*   **[googleads/google-ads-mcp](https://github.com/googleads/google-ads-mcp)**
+    *   **O que é:** Servidor MCP para consultar e operar dados do Google Ads.
+    *   **Quando usar:** Integrar análises de campanhas a agentes.
+    *   **Licença:** 🟢 **Apache 2.0**.
+*   **[gomarble-ai/facebook-ads-mcp-server](https://github.com/gomarble-ai/facebook-ads-mcp-server)**
+    *   **O que é:** Servidor MCP para dados de anúncios do Facebook.
+    *   **Quando usar:** Consultar campanhas e métricas de anúncios com agentes.
+    *   **Licença:** 🟢 **MIT**.
+*   **[googleanalytics/google-analytics-mcp](https://github.com/googleanalytics/google-analytics-mcp)**
+    *   **O que é:** Servidor MCP para APIs do Google Analytics.
+    *   **Quando usar:** Consultar relatórios e propriedades do Analytics com agentes.
+    *   **Licença:** 🟢 **Apache 2.0**.
 *   **[joeyism/linkedin_scraper](https://github.com/joeyism/linkedin_scraper)**
     *   **O que é:** Biblioteca Python para coletar dados de perfis do LinkedIn.
     *   **Quando usar:** Para estudar integrações e coleta de dados profissionais em projetos autorizados.
