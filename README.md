@@ -670,6 +670,10 @@ Repositórios com skills e extensões de instruções para agentes (Cursor, Clau
 
 ## 🛠️ Recursos Gerais para Desenvolvedores
 
+*   **[scalar/scalar](https://github.com/scalar/scalar)**
+    *   **O que é:** Ferramentas para documentar e explorar APIs com OpenAPI, incluindo referência interativa e cliente de requisições.
+    *   **Quando usar:** Para publicar documentação de APIs e testar endpoints a partir de uma especificação OpenAPI.
+    *   **Licença:** 🟢 **MIT**
 *   **[sindresorhus/awesome](https://github.com/sindresorhus/awesome)**
     *   **O que é:** Índice gigante que aponta para outras listas "Awesome".
     *   **Quando usar:** Para descobrir listas curadas de ferramentas, bibliotecas e recursos sobre um tema.
