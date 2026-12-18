@@ -1332,6 +1332,22 @@ Atenção especial nesta categoria, pois muitas destas empresas sobrevivem vende
 
 ## 🎨 Design e UI
 
+*   **[shadcn-ui/ui](https://github.com/shadcn-ui/ui)**
+    *   **O que é:** Coleção de componentes de interface acessíveis e personalizáveis para construir sistemas de UI.
+    *   **Quando usar:** Para adicionar componentes ao projeto e adaptar o código ao seu design.
+    *   **Licença:** 🟢 **MIT**.
+*   **[google/material-design-icons](https://github.com/google/material-design-icons)**
+    *   **O que é:** Repositório de ícones Material Design e Material Symbols do Google.
+    *   **Quando usar:** Para criar interfaces com ícones consistentes e variantes de estilo.
+    *   **Licença:** 🟢 **Apache 2.0**.
+*   **[FortAwesome/Font-Awesome](https://github.com/FortAwesome/Font-Awesome)**
+    *   **O que é:** Biblioteca de ícones e ferramentas do Font Awesome Free.
+    *   **Quando usar:** Para inserir ícones em sites e aplicações web.
+    *   **Licença:** Ícones **CC BY 4.0**, fontes **SIL OFL 1.1** e código **MIT**. A versão Pro tem termos próprios.
+*   **[iconify/icon-sets (Streamline)](https://github.com/iconify/icon-sets/blob/master/json/streamline.json)**
+    *   **O que é:** Coleção Streamline distribuída pelo Iconify. O arquivo reúne ícones em formato JSON.
+    *   **Quando usar:** Para consumir ícones Streamline em projetos que usam o ecossistema Iconify.
+    *   **Licença:** 🟢 **CC BY 4.0** para esta coleção, com atribuição.
 *   **[VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md)**
     *   **O que é:** Coleção de arquivos DESIGN.md com referências de sistemas visuais.
     *   **Quando usar:** Consultar diretrizes visuais para interfaces e agentes de design.
